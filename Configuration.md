@@ -1,0 +1,41 @@
+You can configure this module in your `description.ext`. This is entirely optional however, since every setting has a default value.  
+Add the class `CfgGradPersistence` to your `description.ext`, then add any of these attributes to configure the module.
+
+## Attributes
+
+Attribute            | Default Value | Explanation
+---------------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+missionTag           | missionName   | The tag that everything in this mission will be saved under. Two missions with the same tag will overwrite each other when saving, even on different terrains. One mission can load the data of a different mission, if they are both saved under the same tag.
+loadOnMissionStart   | 1             | Toggles automatic loading on start of mission.
+missionWaitCondition | "true"        | Condition before data will be automatically loaded. Also applies to automatic loading of JIP players.
+playerWaitCondition  | "true"        | Condition before a player will be loaded. Passed parameters are `[unit,side of unit,unit classname,unit roleDescription]`
+saveUnits            | 1             | Toggles saving of AI units. 0 to disable, 1 to save only units that were not placed in the editor, 2 to save all units
+saveVehicles         | 1             | Toggles saving of vehicles, static weapons, containers (i.e. ammoboxes), certain objects. 0,1,2 same as `saveUnits`
+saveStatics          | 1             | Toggles saving of static objects such as houses, walls, trees, etc. 0,1,2 same as `saveUnits`
+savePlayerInventory  | 1             | Toggles saving of player inventories. 0 to disable, 1 to enable.
+savePlayerDamage     | 0             | Toggles saving of player health. 0 to disable, 1 to enable.
+savePlayerPosition   | 0             | Toggles saving of player position. 0 to disable, 1 to enable.
+savePlayerMoney      | 0             | Toggles saving of player money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu) or [GRAD Moneymenu](https://github.com/gruppe-adler/grad-moneyMenu)
+
+## Example
+
+```sqf
+class CfgGradPersistence {
+    missionTag = "my_persistent_mission";
+	loadOnMissionStart = 1;
+    missionWaitCondition = "true";
+	playerWaitCondition = "(_this select 0) getVariable ["missionStuffComplete",false]";
+    saveUnits = 2;
+    saveVehicles = 0;
+    saveStatics = 1;
+    savePlayerInventory = 1;
+    savePlayerDamage = 0;
+    savePlayerPosition = 0;
+    savePlayerMoney = 1;
+};
+```
+
+## Next Page
+Alright, configuration complete. Let's take a look at how to actually use it.
+
+[![](http://i.imgur.com/G0ZmvsF.png)](Usage)
