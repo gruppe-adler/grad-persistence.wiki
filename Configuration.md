@@ -13,9 +13,10 @@ saveUnits            | 1             | Toggles saving of AI units. 0 to disable,
 saveVehicles         | 1             | Toggles saving of vehicles, static weapons, containers (i.e. ammoboxes), certain objects. 0,1,2 same as `saveUnits`
 saveStatics          | 1             | Toggles saving of static objects such as houses, walls, trees, etc. 0,1,2 same as `saveUnits`
 savePlayerInventory  | 1             | Toggles saving of player inventories. 0 to disable, 1 to enable.
-savePlayerDamage     | 0             | Toggles saving of player health. 0 to disable, 1 to enable.
-savePlayerPosition   | 0             | Toggles saving of player position. 0 to disable, 1 to enable.
-savePlayerMoney      | 0             | Toggles saving of player money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu) or [GRAD Moneymenu](https://github.com/gruppe-adler/grad-moneyMenu)
+savePlayerDamage     | 1             | Toggles saving of player health. 0 to disable, 1 to enable.
+savePlayerPosition   | 1             | Toggles saving of player position. 0 to disable, 1 to enable.
+savePlayerMoney      | 1             | Toggles saving of player money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu) or [GRAD Moneymenu](https://github.com/gruppe-adler/grad-moneyMenu)
+saveTeamAccounts     | 1             | Toggles saving of shared team money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu)
 
 ## Example
 
@@ -32,6 +33,7 @@ class CfgGradPersistence {
     savePlayerDamage = 0;
     savePlayerPosition = 0;
     savePlayerMoney = 1;
+    saveTeamAccounts = 0;
 };
 ```
 
