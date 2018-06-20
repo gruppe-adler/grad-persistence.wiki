@@ -10,7 +10,8 @@ loadOnMissionStart   | 1             | Toggles automatic loading on start of mis
 missionWaitCondition | "true"        | Condition before data will be automatically loaded. Also applies to automatic loading of JIP players.
 playerWaitCondition  | "true"        | Condition before a player will be loaded. Passed parameters are `[unit,side of unit,unit classname,unit roleDescription]`
 saveUnits            | 1             | Toggles saving of AI units. 0 to disable, 1 to save only units that were not placed in the editor, 2 to save all units
-saveVehicles         | 1             | Toggles saving of vehicles, static weapons, containers (i.e. ammoboxes), certain objects. 0,1,2 same as `saveUnits`
+saveVehicles         | 1             | Toggles saving of vehicles, static weapons, certain objects. 0,1,2 same as `saveUnits`
+saveContainers       | 1             | Toggles saving of containers such as ammo boxes. 0,1,2 same as `saveUnits`
 saveStatics          | 1             | Toggles saving of static objects such as houses, walls, trees, etc. 0,1,2 same as `saveUnits`
 savePlayerInventory  | 1             | Toggles saving of player inventories. 0 to disable, 1 to enable.
 savePlayerDamage     | 1             | Toggles saving of player health. 0 to disable, 1 to enable.
@@ -28,6 +29,7 @@ class CfgGradPersistence {
     playerWaitCondition = "(_this select 0) getVariable ['missionStuffComplete',false]";
     saveUnits = 2;
     saveVehicles = 0;
+    saveContainers = 1;
     saveStatics = 1;
     savePlayerInventory = 1;
     savePlayerDamage = 0;
