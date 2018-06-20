@@ -23,9 +23,9 @@ saveTeamAccounts     | 1             | Toggles saving of shared team money. Need
 ```sqf
 class CfgGradPersistence {
     missionTag = "my_persistent_mission";
-	loadOnMissionStart = 1;
+    loadOnMissionStart = 1;
     missionWaitCondition = "true";
-	playerWaitCondition = "(_this select 0) getVariable ["missionStuffComplete",false]";
+    playerWaitCondition = "(_this select 0) getVariable ['missionStuffComplete',false]";
     saveUnits = 2;
     saveVehicles = 0;
     saveStatics = 1;
