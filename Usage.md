@@ -1,8 +1,8 @@
 ## Loading
-With `loadOnMissionStart` the mission is loaded automatically. JIP and disconnecting players are saved automatically. To load the mission manually you can use [[grad_persistence_fnc_loadMission|loadMission]] or the admin chat-command `#gradpersistenceLoad`. This only works for logged admins, not for voted admins. 
+With `loadOnMissionStart` the mission is loaded automatically. To load the mission manually you can use [[grad_persistence_fnc_loadMission|loadMission]] or the admin chat-command `#gradpersistenceLoad`. This only works for logged admins, not for voted admins. 
 
 ## Saving
-Saving the mission needs to be done manually. Either with [[grad_persistence_fnc_saveMission|saveMission]] or with the admin chat-command `#gradpersistenceSave`. This only works for logged admins, not for voted admins.
+JIP and disconnecting players are saved automatically. Saving the mission needs to be done manually. Either with [[grad_persistence_fnc_saveMission|saveMission]] or with the admin chat-command `#gradpersistenceSave`. This only works for logged admins, not for voted admins.
 
 ## Exclusions
 You can exclude objects/groups from saving by setting the variable `grad_persistence_isExcluded` to true.
