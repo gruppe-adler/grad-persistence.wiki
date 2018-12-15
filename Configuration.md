@@ -26,7 +26,7 @@ class CfgGradPersistence {
     missionTag = "my_persistent_mission";
     loadOnMissionStart = 1;
     missionWaitCondition = "true";
-    playerWaitCondition = "(_this select 0) getVariable ['missionStuffComplete',false]";
+    playerWaitCondition = "true";
     saveUnits = 2;
     saveVehicles = 0;
     saveContainers = 1;
