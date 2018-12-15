@@ -9,10 +9,10 @@ missionTag           | missionName   | The tag that everything in this mission w
 loadOnMissionStart   | 1             | Toggles automatic loading on start of mission.
 missionWaitCondition | "true"        | Condition before data will be automatically loaded. Also applies to automatic loading of JIP players.
 playerWaitCondition  | "true"        | Condition before a player will be loaded. Passed parameters are `[unit,side of unit,unit classname,unit roleDescription]`
-saveUnits            | 1             | Toggles saving of AI units. 0 to disable, 1 to save only units that were not placed in the editor, 2 to save all units
-saveVehicles         | 1             | Toggles saving of vehicles, static weapons, certain objects. 0,1,2 same as `saveUnits`
-saveContainers       | 1             | Toggles saving of containers such as ammo boxes. 0,1,2 same as `saveUnits`
-saveStatics          | 1             | Toggles saving of static objects such as houses, walls, trees, etc. 0,1,2 same as `saveUnits`
+saveUnits            | 1             | Toggles saving of AI units. 0 to disable, 1 to save only units that were not placed in the editor, 2 to save all units, 3 to save only editor placed units
+saveVehicles         | 1             | Toggles saving of vehicles, static weapons, certain objects. 0,1,2,3 same as `saveUnits`
+saveContainers       | 1             | Toggles saving of containers such as ammo boxes. 0,1,2,3 same as `saveUnits`
+saveStatics          | 1             | Toggles saving of static objects such as houses, walls, trees, etc. 0,1,2,3 same as `saveUnits`
 savePlayerInventory  | 1             | Toggles saving of player inventories. 0 to disable, 1 to enable.
 savePlayerDamage     | 1             | Toggles saving of player health. 0 to disable, 1 to enable.
 savePlayerPosition   | 1             | Toggles saving of player position. 0 to disable, 1 to enable.
