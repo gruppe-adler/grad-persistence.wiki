@@ -10,6 +10,7 @@ GRAD AI Command
 
 ### More Info
 * [Saving Variables](saving-variables)
+* [Saving Triggers](saving-triggers)
 
 ### [[Functions]]
 * [[loadMission]]
