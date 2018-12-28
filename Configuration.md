@@ -13,8 +13,8 @@ saveUnits            | 1             | Toggles saving of AI units. 0 to disable,
 saveVehicles         | 1             | Toggles saving of vehicles, static weapons, certain objects. 0,1,2,3 same as `saveUnits`
 saveContainers       | 1             | Toggles saving of containers such as ammo boxes. 0,1,2,3 same as `saveUnits`
 saveStatics          | 1             | Toggles saving of static objects such as houses, walls, trees, etc. 0,1,2,3 same as `saveUnits`
-saveMarkers          | 0             | Toggles saving of markers. 0,1,2,3 same as `saveUnits`. Of user created markers, only those in global channel will be saved.
-saveTasks            | 0             | Toggles saving of tasks. 0 to disable, 1 to enable. Only saves tasks that are assigned globally or to a side.
+saveMarkers          | 0             | Toggles saving of markers. 0,1,2,3 same as `saveUnits`. Of user created markers, only those in global channel will be saved. [...read more](Saving-Markers)
+saveTasks            | 0             | Toggles saving of tasks. 0 to disable, 1 to enable. Only saves tasks that are assigned globally or to a side. [...read more](Saving-Tasks)
 saveTriggers         | 0             | Toggles saving of triggers. 0 to disable, 1 to enable, 2 to enable and re-execute the statements of triggers which have already been activated. [...read more](Saving-Triggers)
 savePlayerInventory  | 1             | Toggles saving of player inventories. 0 to disable, 1 to enable.
 savePlayerDamage     | 1             | Toggles saving of player health. 0 to disable, 1 to enable.
