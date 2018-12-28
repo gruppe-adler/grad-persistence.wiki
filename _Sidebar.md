@@ -11,6 +11,8 @@ GRAD Persistence
 ### More Info
 * [Saving Variables](saving-variables)
 * [Saving Triggers](saving-triggers)
+* [Saving Markers](saving-markers)
+* [Saving Tasks](saving-tasks)
 
 ### [[Functions]]
 * [[loadMission]]
