@@ -55,6 +55,19 @@ class CfgGradPersistence {
     savePlayerMoney = 1;
 
     saveTeamAccounts = 0;
+
+    class customVariables {
+        class var1 {
+            varName = "mcd_myVariable_test";
+            varNamespace = "mission";
+            public = 0;
+        };
+        class var2 {
+            varName = "mcd_myPublicVariableOnAUnit_test";
+            varNamespace = "unit";
+            public = 1;
+        };
+    };
 };
 ```
 
