@@ -1,1 +1,9 @@
-asd
+You can save triggers by setting the `saveTriggers` attribute in [`CfgGradPersistence`](configuration) to 1 or 2.
+
+## Re-Execution
+If you set `saveTriggers = 2;`, any trigger that had been activated before the mission was saved, will have its statements re-executed on mission load. If you want to decide this on a per-trigger basis, you can do `_trigger setVariable ["grad_persistence_reExecute",_reExecute]`, where `_reExecute` is bool.
+
+## Limitations
+The trigger's `makeGlobal` parameter is lost during mission saving. That means if you ticked the trigger's `server only` option in Eden, the trigger will be global after loading the mission. Conversely this also means that you can only save triggers that are known to the server. If you created a trigger with a client-local script, that trigger will not be saved.
+
+Be careful with using `thisList` in your trigger statements, if you want re-execution. The `thisList` array is not updated every frame, so it might be empty when the trigger is re-executed on mission load.
