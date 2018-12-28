@@ -3,24 +3,46 @@ Add the class `CfgGradPersistence` to your `description.ext`, then add any of th
 
 ## Attributes
 
+### General Settings
 Attribute            | Default Value | Explanation
----------------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-missionTag           | `missionName`   | String - The tag that everything in this mission will be saved under. Two missions with the same tag will overwrite each other when saving, even on different terrains. One mission can load the data of a different mission, if they are both saved under the same tag.
+---------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------
+missionTag           | `missionName` | String - The tag that everything in this mission will be saved under. Two missions with the same tag will overwrite each other when saving, even on different terrains. One mission can load the data of a different mission, if they are both saved under the same tag.
 loadOnMissionStart   | 1             | 0/1 - Toggles automatic loading on start of mission.
 missionWaitCondition | "true"        | Statement - Condition before data will be automatically loaded. Also applies to automatic loading of JIP players.
 playerWaitCondition  | "true"        | Statment - Condition before a player will be loaded. Passed parameters are `[unit,side of unit,unit classname,unit roleDescription]`.
-saveUnits            | 1             | 0/1/2/3 - AI units. [...read more](Saving-Objects)
-saveVehicles         | 1             | 0/1/2/3 - Vehicles, static weapons, certain objects.
-saveContainers       | 1             | 0/1/2/3 - Containers such as ammo boxes.
-saveStatics          | 1             | 0/1/2/3 - Static objects such as houses, walls, trees, etc.
-saveMarkers          | 0             | 0/1/2/3 - Of user created markers, only those in global channel will be saved. [...read more](Saving-Markers)
-saveTasks            | 0             | 0/1 - Only saves tasks that are assigned globally or to a side. [...read more](Saving-Tasks)
-saveTriggers         | 0             | 0/1/2 - 0 to disable, 1 to enable, 2 to enable and re-execute the statements of triggers which have already been activated. [...read more](Saving-Triggers)
-savePlayerInventory  | 1             | 0/1 - Toggles saving of player inventories.
-savePlayerDamage     | 1             | 0/1 - Toggles saving of player health.
-savePlayerPosition   | 1             | 0/1 - Toggles saving of player position.
-savePlayerMoney      | 1             | 0/1 - Toggles saving of player money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu) or [GRAD Moneymenu](https://github.com/gruppe-adler/grad-moneyMenu)
-saveTeamAccounts     | 1             | 0/1 - Toggles saving of shared team money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu)
+
+### Objects
+
+These accept a value between 0 and 3.
+0: disabled
+1: editor-placed objects only
+2: all objects
+3: only objects that were created during the mission (either user placed or by script/module/Zeus)
+
+Attribute      | Default Value | Explanation
+---------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------
+saveUnits      | 1             | 0/1/2/3 - AI units.
+saveVehicles   | 1             | 0/1/2/3 - Vehicles, static weapons, certain objects.
+saveContainers | 1             | 0/1/2/3 - Containers such as ammo boxes.
+saveStatics    | 1             | 0/1/2/3 - Static objects such as houses, walls, trees, etc.
+
+### Players and Money
+
+Attribute           | Default Value | Explanation
+--------------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------
+savePlayerInventory | 1             | 0/1 - Toggles saving of player inventories.
+savePlayerDamage    | 1             | 0/1 - Toggles saving of player health.
+savePlayerPosition  | 1             | 0/1 - Toggles saving of player position.
+savePlayerMoney     | 1             | 0/1 - Toggles saving of player money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu) or [GRAD Moneymenu](https://github.com/gruppe-adler/grad-moneyMenu)
+saveTeamAccounts    | 1             | 0/1 - Toggles saving of shared team money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu)
+
+### Other
+
+Attribute    | Default Value | Explanation
+-------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------
+saveMarkers  | 0             | 0/1/2/3 - Same as objects: 0 - disabled, 1 - editor-placed, etc. Of user created markers, only those in global channel will be saved. [...read more](Saving-Markers)
+saveTasks    | 0             | 0/1 - Only saves tasks that are assigned globally or to a side. [...read more](Saving-Tasks)
+saveTriggers | 0             | 0/1/2 - 0 to disable, 1 to enable, 2 to enable and re-execute the statements of triggers which have already been activated. [...read more](Saving-Triggers)
 
 ## Custom Variables
 You can save custom variables by adding the `customVariables` class to `CfgGradPersistence` and then adding a class per variable with the following attributes:
