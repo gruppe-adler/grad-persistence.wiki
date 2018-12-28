@@ -19,6 +19,8 @@ These accept a value between 0 and 3.
 2: all objects
 3: only objects that were created during the mission (either user placed or by script/module/Zeus)
 
+When saving editor-placed objects, keep in mind that all saved objects will be created on mission load. This means there will be duplicates, unless you delete all objects that have a save state from the editor.
+
 Attribute      | Default Value | Explanation
 ---------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------
 saveUnits      | 1             | 0/1/2/3 - AI units.
@@ -36,6 +38,8 @@ savePlayerPosition  | 1             | 0/1 - Toggles saving of player position.
 savePlayerMoney     | 1             | 0/1 - Toggles saving of player money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu) or [GRAD Moneymenu](https://github.com/gruppe-adler/grad-moneyMenu)
 
 ### Other
+
+When saving editor-placed markers, triggers and tasks, keep in mind that all saved objects will be created on mission load. This means there will be duplicates, unless you delete all objects that have a save state from the editor.
 
 Attribute        | Default Value | Explanation
 -----------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------
