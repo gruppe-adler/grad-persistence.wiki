@@ -71,8 +71,3 @@ class CfgGradPersistence {
     };
 };
 ```
-
-## Next Page
-Alright, configuration complete. Let's take a look at how to actually use it.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](Usage)

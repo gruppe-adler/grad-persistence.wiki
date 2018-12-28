@@ -25,8 +25,3 @@ class CfgFunctions {
     #include "node_modules\grad-persistence\cfgFunctions.hpp"
 };
 ```
-
-## Next page
-Now that we are done installing, let's take a look at how to configure it.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](Configuration)
