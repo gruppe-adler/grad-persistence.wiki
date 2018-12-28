@@ -1,4 +1,4 @@
-You can save triggers by setting the `saveTriggers` attribute in [`CfgGradPersistence`](configuration) to 1 or 2.
+You can save triggers by setting the `saveTriggers` attribute in [`CfgGradPersistence`](configuration) to 1 or 2. Trigger status (activated / not activated), as well as most of its properties will be saved.
 
 ## Re-Execution
 If you set `saveTriggers = 2;`, any trigger that had been activated before the mission was saved, will have its statements re-executed on mission load. If you want to decide this on a per-trigger basis, you can do `_trigger setVariable ["grad_persistence_reExecute",_reExecute]`, where `_reExecute` is bool.

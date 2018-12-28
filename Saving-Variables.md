@@ -14,6 +14,7 @@ The following `varNamespace` values can be used:
 * static
 * container
 * player
+* trigger
 
 ## Public
 If the `public` attribute is set to 1, this variable will be broadcast across the network. This basically does `publicVariable` on mission load.
