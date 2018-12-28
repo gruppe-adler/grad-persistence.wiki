@@ -28,7 +28,7 @@ You can save custom variables by adding the `customVariables` class to `CfgGradP
 Attribute    | Explanation
 -------------|----------------------------------------------------------------------
 varName      | String - The variable's name.
-varNamespace | String - The variable's namespace. [[...read more|Saving-Variables]].
+varNamespace | String - The variable's namespace. [...read more](Saving-Variables).
 public       | 0/1 - Make variable public. (third setVariable parameter)
 
 
