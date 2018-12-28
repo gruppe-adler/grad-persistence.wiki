@@ -26,7 +26,7 @@ saveVehicles   | 1             | 0/1/2/3 - Vehicles, static weapons, certain obj
 saveContainers | 1             | 0/1/2/3 - Containers such as ammo boxes.
 saveStatics    | 1             | 0/1/2/3 - Static objects such as houses, walls, trees, etc.
 
-### Players and Money
+### Players
 
 Attribute           | Default Value | Explanation
 --------------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -34,15 +34,15 @@ savePlayerInventory | 1             | 0/1 - Toggles saving of player inventories
 savePlayerDamage    | 1             | 0/1 - Toggles saving of player health.
 savePlayerPosition  | 1             | 0/1 - Toggles saving of player position.
 savePlayerMoney     | 1             | 0/1 - Toggles saving of player money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu) or [GRAD Moneymenu](https://github.com/gruppe-adler/grad-moneyMenu)
-saveTeamAccounts    | 1             | 0/1 - Toggles saving of shared team money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu)
 
 ### Other
 
-Attribute    | Default Value | Explanation
--------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------
-saveMarkers  | 0             | 0/1/2/3 - Same as objects: 0 - disabled, 1 - editor-placed, etc. Of user created markers, only those in global channel will be saved. [...read more](Saving-Markers)
-saveTasks    | 0             | 0/1 - Only saves tasks that are assigned globally or to a side. [...read more](Saving-Tasks)
-saveTriggers | 0             | 0/1/2 - 0 to disable, 1 to enable, 2 to enable and re-execute the statements of triggers which have already been activated. [...read more](Saving-Triggers)
+Attribute        | Default Value | Explanation
+-----------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+saveMarkers      | 0             | 0/1/2/3 - Same as objects: 0 - disabled, 1 - editor-placed, etc. Of user created markers, only those in global channel will be saved. [...read more](Saving-Markers)
+saveTasks        | 0             | 0/1 - Only saves tasks that are assigned globally or to a side. [...read more](Saving-Tasks)
+saveTriggers     | 0             | 0/1/2 - 0 to disable, 1 to enable, 2 to enable and re-execute the statements of triggers which have already been activated. [...read more](Saving-Triggers)
+saveTeamAccounts | 1             | 0/1 - Toggles saving of shared team money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu)
 
 ## Custom Variables
 You can save custom variables by adding the `customVariables` class to `CfgGradPersistence` and then adding a class per variable with the following attributes:
