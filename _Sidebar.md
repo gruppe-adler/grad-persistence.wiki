@@ -8,6 +8,9 @@ GRAD AI Command
 * [[Configuration]]
 * [[Usage]]
 
+### More Info
+* [Saving Variables](saving-variables)
+
 ### [[Functions]]
 * [[loadMission]]
 * [[saveMission]]
