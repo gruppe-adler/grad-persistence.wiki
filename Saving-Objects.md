@@ -1,6 +1,6 @@
 Save objects by setting the relevant attributes in [`CfgGradPersistence`](configuration#objects) to `>1`.
 
-When saving editor-placed objects, keep in mind that all saved objects will be created on mission load. This means there will be duplicates, unless you delete all objects that have a save state from the editor.
+When saving editor-placed objects, the variable name of an object will be saved and restored on mission load. If an object with the saved variable name already exists, that object will be used instead of spawning a new one. What that means is if you want to save editor objects, but don't want to delete them before your mission is played for the second time, your editor objects *must* have a variable name assigned! Otherwise a duplicate will be spawned when loading.
 
 ## Values
 
