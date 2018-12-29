@@ -1,4 +1,4 @@
-You can save markers by setting the `saveMarkers` attribute in [`CfgGradPersistence`](configuration) to 1,2 or 3.
+You can save markers by setting the `saveMarkers` attribute in [`CfgGradPersistence`](configuration#other) to 1,2 or 3.
 
 1: only save editor placed markers
 2: save all markers
