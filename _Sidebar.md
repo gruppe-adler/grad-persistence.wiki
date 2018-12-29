@@ -13,6 +13,8 @@ GRAD Persistence
 * [Saving Triggers](saving-triggers)
 * [Saving Markers](saving-markers)
 * [Saving Tasks](saving-tasks)
+* [Saving Objects](saving-objects)
+* [Saving Players](saving-players)
 
 ### [[Functions]]
 * [[loadMission]]
