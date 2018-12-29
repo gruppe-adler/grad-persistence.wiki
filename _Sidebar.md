@@ -20,7 +20,3 @@ GRAD Persistence
 * [[loadMission]]
 * [[saveMission]]
 * [[clearMissionData]]
-* [[saveGroups]]
-* [[savePlayer]]
-* [[saveStatics]]
-* [[saveVehicles]]
