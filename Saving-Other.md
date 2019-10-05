@@ -12,3 +12,4 @@ saveMarkers      | 0             | 0/1/2/3 - Same as objects: 0 - disabled, 1 - 
 saveTasks        | 0             | 0/1 - Only saves tasks that are assigned globally or to a side. [...read more](Saving-Tasks)
 saveTriggers     | 0             | 0/1/2 - 0 to disable, 1 to enable, 2 to enable and re-execute the statements of triggers which have already been activated. [...read more](Saving-Triggers)
 saveTeamAccounts | 1             | 0/1 - Toggles saving of shared team money. Needs [GRAD ListBuymenu](https://github.com/gruppe-adler/grad-listBuymenu)
+saveTimeAndDate | 1 | 0/1 - Toggles saving of time and date.
