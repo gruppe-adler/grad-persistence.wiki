@@ -46,6 +46,7 @@ saveTimeAndDate | 1 | 0/1 - Toggles saving of time and date.
 [...read more](saving-other)
 
 ## Blacklisting
+You can blacklist objects from being loaded by adding their classnames to the `blacklist`. This works independent of the object's type (unit / vehicle / container / ...).
 
 Attribute | Default Value | Explanation
 ---|---|---
