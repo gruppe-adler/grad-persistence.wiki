@@ -45,6 +45,14 @@ saveTimeAndDate | 1 | 0/1 - Toggles saving of time and date.
 
 [...read more](saving-other)
 
+## Blacklisting
+
+Attribute | Default Value | Explanation
+---|---|---
+blacklist | [] | Array - Array of classnames that are blacklisted from being loaded.
+
+[...read more](blacklisting)
+
 ## Custom Variables
 You can save custom variables by adding the `customVariables` class to `CfgGradPersistence` and then adding a class per variable with the following attributes:
 
@@ -80,6 +88,11 @@ class CfgGradPersistence {
 
     saveTeamAccounts = 0;
 
+    blacklist[] = {
+        "B_Truck_01_mover_F",
+        "MapBoard_seismic_F"
+    };
+
     class customVariables {
         class var1 {
             varName = "mcd_myVariable_test";
@@ -91,11 +104,6 @@ class CfgGradPersistence {
             varNamespace = "unit";
             public = 1;
         };
-    };
-
-    blacklist[] = {
-        "B_Truck_01_mover_F",
-        "MapBoard_seismic_F"
     };
 };
 ```
