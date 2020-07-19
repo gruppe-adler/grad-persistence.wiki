@@ -92,5 +92,10 @@ class CfgGradPersistence {
             public = 1;
         };
     };
+
+    blacklist[] = {
+        "B_Truck_01_mover_F",
+        "MapBoard_seismic_F"
+    };
 };
 ```
