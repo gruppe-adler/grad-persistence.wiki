@@ -15,6 +15,7 @@ GRAD Persistence
 * [Saving Tasks](saving-tasks)
 * [Saving Objects](saving-objects)
 * [Saving Players](saving-players)
+* [Blacklisting Classes](blacklisting)
 
 ### [[Functions]]
 * [[loadMission]]
