@@ -1,5 +1,3 @@
-## Blacklisting
-
 You can blacklist classnames by adding the `blacklist` attribute to your `CfgGradPersistence` (see [[Configuration]]). The classnames that are added here will not be saved and loaded. You can also dynamically change the blacklist during missiontime, as well as blacklisting and unblacklisting single objects, by using the available [[Functions]]. 
 
 Blacklisting will work for any objects including players and triggers. Blacklisting will not work for tasks and markers.
