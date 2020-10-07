@@ -1,12 +1,30 @@
 ## Loading
 With `loadOnMissionStart` the mission is loaded automatically. 
 
-To load the mission manually (excluding players) you can use [[grad_persistence_fnc_loadMission|loadMission]] or the admin chat-command `#gradpersistenceLoad`. This only works for logged admins, not for voted admins. 
+To load the mission manually (excluding players) you can use [[grad_persistence_fnc_loadMission|loadMission]].
 
-To load all players you can use [[grad_persistence_fnc_loadAllPlayers|loadAllPlayers]] or the admin chat-command `#gradpersistenceLoadPlayers`. This only works for logged admins, not for voted admins.
+To load all players you can use [[grad_persistence_fnc_loadAllPlayers|loadAllPlayers]].
 
 ## Saving
-JIP and disconnecting players are saved automatically. Saving the mission needs to be done manually. Either with [[grad_persistence_fnc_saveMission|saveMission]] or with the admin chat-command `#gradpersistenceSave`. This only works for logged admins, not for voted admins.
+JIP and disconnecting players are saved automatically. Saving the mission needs to be done manually with [[grad_persistence_fnc_saveMission|saveMission]].
+
+## Chatcommands
+The following chatcommands only work for logged in admins, not for voted in admins.
+
+### #gradPersistenceLoad
+Loads the mission manually, excluding players (which are typically loaded on connect).
+
+### #gradPersistenceLoadPlayers
+Loads all connected players. Reloads players that were already loaded.
+
+### #gradPersistenceLoadPlayer <name> 
+Load a single player by their name. Do not use quotes. Name is not case sensitive. Example: `#gradPersistenceLoadPlayer mcdiod`
+
+### #gradPersistenceLoadPlayer <UID>
+Load a single player by their [UID](https://community.bistudio.com/wiki/getPlayerUID). Do not use quotes. Example: `#gradPersistenceLoadPlayer 76564218044320063`
+
+### #gradPersistenceSave
+Manually saves the entire mission, including players, according to [[configuration]].
 
 ## Exclusions
 You can exclude objects/groups from saving by setting the variable `grad_persistence_isExcluded` to true.
