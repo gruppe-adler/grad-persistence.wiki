@@ -7,6 +7,7 @@ GRAD Persistence
 * [[Installation]]
 * [[Configuration]]
 * [[Usage]]
+* [[Chatcommands]]
 
 ### More Info
 * [Saving Variables](saving-variables)
