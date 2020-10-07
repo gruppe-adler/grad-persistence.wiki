@@ -11,19 +11,19 @@ JIP and disconnecting players are saved automatically. Saving the mission needs 
 ## Chatcommands
 The following chatcommands only work for logged in admins, not for voted in admins.
 
-**#gradPersistenceLoad**
+**#gradPersistenceLoad**  
 Loads the mission manually, excluding players (which are typically loaded on connect).
 
-**#gradPersistenceLoadPlayers**
+**#gradPersistenceLoadPlayers**  
 Loads all connected players. Reloads players that were already loaded.
 
-**#gradPersistenceLoadPlayer <name>**
+**#gradPersistenceLoadPlayer <name>**  
 Load a single player by their name. Do not use quotes. Name is not case sensitive. Example: `#gradPersistenceLoadPlayer mcdiod`
 
-**#gradPersistenceLoadPlayer <UID>**
+**#gradPersistenceLoadPlayer <UID>**  
 Load a single player by their [UID](https://community.bistudio.com/wiki/getPlayerUID). Do not use quotes. Example: `#gradPersistenceLoadPlayer 76564218044320063`
 
-**#gradPersistenceSave**
+**#gradPersistenceSave**  
 Manually saves the entire mission, including players, according to [[configuration]].
 
 ## Exclusions
