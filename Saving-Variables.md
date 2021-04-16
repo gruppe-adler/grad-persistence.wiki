@@ -12,6 +12,7 @@ The following `varNamespace` values can be used:
 * group
 * vehicle
 * static
+* gradFortificationsStatic
 * container
 * player
 * trigger

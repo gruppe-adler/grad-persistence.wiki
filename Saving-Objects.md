@@ -13,9 +13,10 @@ Value | Explanation
 
 ## Attributes
 
-Attribute      | Default Value | Explanation
----------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------
-saveUnits      | 1             | 0/1/2/3 - AI units.
-saveVehicles   | 1             | 0/1/2/3 - Vehicles, static weapons, certain objects.
-saveContainers | 1             | 0/1/2/3 - Containers such as ammo boxes.
-saveStatics    | 1             | 0/1/2/3 - Static objects such as houses, walls, trees, etc.
+Attribute                     | Default Value | Explanation
+------------------------------|---------------|--------------------------------------------------------------------------------------------------------------
+saveUnits                     | 1             | 0/1/2/3 - AI units.
+saveVehicles                  | 1             | 0/1/2/3 - Vehicles, static weapons, certain objects.
+saveContainers                | 1             | 0/1/2/3 - Containers such as ammo boxes.
+saveStatics                   | 1             | 0/1/2/3 - Static objects such as houses, walls, trees, etc. excluding those created with grad-fortifications.
+saveGradFortificationsStatics | 3             | 0/3 - Static objects that were created with grad-fortifications during mission runtime.

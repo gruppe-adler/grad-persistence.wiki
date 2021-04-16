@@ -13,12 +13,13 @@ playerWaitCondition  | "true"        | Statment - Condition before a player will
 
 ### Objects
 
-Attribute      | Default Value | Explanation
----------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------
-saveUnits      | 1             | 0/1/2/3 - AI units.
-saveVehicles   | 1             | 0/1/2/3 - Vehicles, static weapons, certain objects.
-saveContainers | 1             | 0/1/2/3 - Containers such as ammo boxes.
-saveStatics    | 1             | 0/1/2/3 - Static objects such as houses, walls, trees, etc.
+Attribute                     | Default Value | Explanation
+------------------------------|---------------|-------------------------------------------------------------------------------------------------------------
+saveUnits                     | 1             | 0/1/2/3 - AI units.
+saveVehicles                  | 1             | 0/1/2/3 - Vehicles, static weapons, certain objects.
+saveContainers                | 1             | 0/1/2/3 - Containers such as ammo boxes.
+saveStatics                   | 1             | 0/1/2/3 - Static objects such as houses, walls, trees, etc. excluding those created with grad-fortifications.
+saveGradFortificationsStatics | 3             | 0/3 - Static objects that were created with grad-fortifications during mission runtime.
 
 [...read more](saving-objects)
 
@@ -78,6 +79,7 @@ class CfgGradPersistence {
     saveVehicles = 1;
     saveContainers = 1;
     saveStatics = 1;
+    saveGradFortificationsStatics = 3;
     saveMarkers = 0;
     saveTasks = 0;
     saveTriggers = 0;
