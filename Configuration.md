@@ -9,7 +9,8 @@ Attribute            | Default Value | Explanation
 missionTag           | `missionName` | String - The tag that everything in this mission will be saved under. Two missions with the same tag will overwrite each other when saving, even on different terrains. One mission can load the data of a different mission, if they are both saved under the same tag.
 loadOnMissionStart   | 0             | 0/1 - Toggles automatic loading on start of mission.
 missionWaitCondition | "true"        | Statement - Condition before data will be automatically loaded. Also applies to automatic loading of JIP players.
-playerWaitCondition  | "true"        | Statment - Condition before a player will be loaded. Passed parameters are `[unit,side of unit,unit classname,unit roleDescription]`.
+playerWaitCondition  | "true"        | Statment - Condition before a player will be loaded. Evaluated on server. Passed parameters are `[unit,side of unit,unit classname,unit roleDescription]`.
+playerWaitConditionLocal  | "true"  |  Statment - Condition before a player will be loaded. Evaluated on client. No passed parameters.
 
 ### Objects
 
