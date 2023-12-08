@@ -35,6 +35,6 @@ Area array has the following format:
 To regularly save the mission, one option is to use a [CBA perFrameHandler](https://cbateam.github.io/CBA_A3/docs/files/common/fnc_addPerFrameHandler-sqf.html):
 
 ```sqf
-// add to init server.sqf to save every 600 seconds:
+// add to initServer.sqf to save every 600 seconds:
 [{[true, 10] call grad_persistence_fnc_saveMission}, 600, []] call CBA_fnc_addPerFrameHandler;
 ```
